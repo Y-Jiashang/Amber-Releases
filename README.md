@@ -29,9 +29,9 @@ Amber 是一款完全运行在本地的 Windows 桌面待办软件。它把「�
 - 系统要求：**Windows 10 / 11 64 位**
 - Release 中仅提供 Amber 的 Windows 安装包，不包含源码；源码仓库为私有
 
-> 当前版本：**1.1.5**
+> 当前版本：**1.1.6**
 >
-> SHA256：`CC319C1816BB6E223D3822F92C3EF5BFB1D52A9CCE9AA88FE8C409EA6BE6EDEB`
+> SHA256：`7FBCD565F55D897C17CFD34C72995B3D5CB12DC043FFDB6BA334BC806D33E015`
 
 ---
 
